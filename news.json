@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-04T21:17:04.389090",
-  "updated_label": "December 4, 2026 at 9:17 PM",
+  "updated": "2026-12-05T21:02:46.423358",
+  "updated_label": "December 5, 2026 at 9:02 PM",
   "count": 10,
   "stories": [
+    {
+      "headline": "The Sonics\u2019 Lasting Place in Seattle",
+      "body": "For Seattle Prep students, the Sonics are nothing more than a memory they have inherited. They know the jerseys. They know about the stars of the past. They have heard the stories of a packed out KeyArena during the playoffs, and what it was like when Seattle had an NBA team of its own. But...",
+      "byline": "Charlie Peterson, Staff Writer",
+      "category": "Athletics",
+      "source": "The Seattle Prep Panther",
+      "sourceType": "panther",
+      "sourceIcon": "\ud83d\udcf0",
+      "link": "https://seapreppanther.org/11796/sports/the-sonics-lasting-place-in-seattle/",
+      "date_iso": "2026-12-04T21:40:22+00:00",
+      "date": "Dec 4, 2026"
+    },
     {
       "headline": "All I want for Christmas is Thanksgiving",
       "body": "For many people, this is too much of a reality: the last trick-or-treater leaves the door as Halloween comes to an end, and people immediately move into the Christmas spirit \u2013 decorations, Christmas music, Christmas cookies, adding a Santa hat to their Snap Bitmoji, etc. And many don\u2019t leave this \u201cspirit\u201d until February. This is...",
@@ -109,18 +121,6 @@
       "sourceIcon": "\ud83d\udcf0",
       "link": "https://seapreppanther.org/11721/entertainment/prep-area-cafe-round-up/",
       "date_iso": "2026-11-06T20:58:38+00:00",
-      "date": "Nov 6, 2026"
-    },
-    {
-      "headline": "No-Brainer News",
-      "body": "",
-      "byline": "Faith Adams, Social Media Editor",
-      "category": "News",
-      "source": "The Seattle Prep Panther",
-      "sourceType": "panther",
-      "sourceIcon": "\ud83d\udcf0",
-      "link": "https://seapreppanther.org/11715/multimedia/graphics/no-brainer-news/",
-      "date_iso": "2026-11-06T20:57:44+00:00",
       "date": "Nov 6, 2026"
     }
   ]
