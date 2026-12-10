@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-08T23:51:27.768606",
-  "updated_label": "December 8, 2026 at 11:51 PM",
+  "updated": "2026-12-10T03:50:06.703224",
+  "updated_label": "December 10, 2026 at 3:50 AM",
   "count": 10,
   "stories": [
+    {
+      "headline": "It is the most wonderful time of the year for gift guides",
+      "body": "With the holidays comes peace, joy, cheer, and stress. Choosing gifts can quickly become something you need to check off your to-do list, rather than a symbol of care and gratitude for the recipient. It is easy to become overwhelmed by the immense amounts of wish lists and guides. What to buy and what to...",
+      "byline": "Charlotte Fleming, Staff Writer",
+      "category": "Entertainment",
+      "source": "The Seattle Prep Panther",
+      "sourceType": "panther",
+      "sourceIcon": "\ud83d\udcf0",
+      "link": "https://seapreppanther.org/11822/entertainment/it-is-the-most-wonderful-time-of-the-year-for-gift-guides/",
+      "date_iso": "2026-12-09T04:01:01+00:00",
+      "date": "Dec 9, 2026"
+    },
+    {
+      "headline": "\u2018Tis the Season to Overconsume",
+      "body": "The holidays are rapidly approaching, and students are buzzing with excitement for the upcoming Christmas break, but what other than Christmas dominates the season of winter? What is people\u2019s top priority this time of year? The answer: holiday shopping. Between Black Friday deals and winter sales, People are buying more now than any other time...",
+      "byline": "The Seattle Prep Panther",
+      "category": "Opinion",
+      "source": "The Seattle Prep Panther",
+      "sourceType": "panther",
+      "sourceIcon": "\ud83d\udcf0",
+      "link": "https://seapreppanther.org/11809/opinion/tis-the-season-to-overconsume/",
+      "date_iso": "2026-12-09T03:59:00+00:00",
+      "date": "Dec 9, 2026"
+    },
     {
       "headline": "Annual Christmas book exchange gives students opportunity to connect through reading",
       "body": "As the holiday season comes closer, the Seattle Prep Book Club is bringing back one of its favorite annual traditions the Christmas book exchange. Run by Ms. Lovejoy, the exchange gives students an opportunity to share books, discover new stories, and spread a little holiday cheer through reading. The exchange works through a simple but...",
@@ -97,30 +121,6 @@
       "sourceIcon": "\ud83d\udcf0",
       "link": "https://seapreppanther.org/11792/prep-life/toes-until-it-snows-the-flip-flop-phenomenon-at-prep/",
       "date_iso": "2026-12-04T18:05:35+00:00",
-      "date": "Dec 4, 2026"
-    },
-    {
-      "headline": "Cozy Reads for Christmas Break",
-      "body": "",
-      "byline": "Lucie Ruettgers, Online Editor",
-      "category": "News",
-      "source": "The Seattle Prep Panther",
-      "sourceType": "panther",
-      "sourceIcon": "\ud83d\udcf0",
-      "link": "https://seapreppanther.org/11841/multimedia/graphics/cozy-reads-for-christmas-break/",
-      "date_iso": "2026-12-04T17:52:31+00:00",
-      "date": "Dec 4, 2026"
-    },
-    {
-      "headline": "Christmas movies connect people in the holidays",
-      "body": "Christmas movies are a staple of the holiday season, with many of them turning into classics that have withstood the tests of time, even after decades of being released. With famous films like \u201cHome Alone\u201d becoming an essential and regular part of the holiday season experience. However, to some, Christmas movies are subjective, with a...",
-      "byline": "Kellen Wilcox, Staff Writer",
-      "category": "Entertainment",
-      "source": "The Seattle Prep Panther",
-      "sourceType": "panther",
-      "sourceIcon": "\ud83d\udcf0",
-      "link": "https://seapreppanther.org/11850/entertainment/christmas-movies-connect-people-in-the-holidays/",
-      "date_iso": "2026-12-04T17:51:47+00:00",
       "date": "Dec 4, 2026"
     }
   ]
