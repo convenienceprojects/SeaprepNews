@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-13T04:58:34.982105",
-  "updated_label": "December 13, 2026 at 4:58 AM",
+  "updated": "2026-12-14T04:03:24.673162",
+  "updated_label": "December 14, 2026 at 4:03 AM",
   "count": 10,
   "stories": [
+    {
+      "headline": "Is Starbucks Worth the Price?",
+      "body": "Every time I go to Starbucks, it feels like the price has made an exponential jump since the last time I went. While their festive holiday drinks may look pretty, are they worth the price? I tried three of their seasonal drinks to see if they are really worth the splurge for a seven-dollar Grande. ...",
+      "byline": "Katelyn Fredette, Editor-in-Chief",
+      "category": "Opinion",
+      "source": "The Seattle Prep Panther",
+      "sourceType": "panther",
+      "sourceIcon": "\ud83d\udcf0",
+      "link": "https://seapreppanther.org/11868/opinion/is-starbucks-worth-the-price/",
+      "date_iso": "2026-12-14T01:01:25+00:00",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "headline": "The crew behind the curtains",
+      "body": "Seattle Prep is home to an illustrious yet intimate theater program. Most students are aware of Prep\u2019s thespian group, and some of them may have even seen one of their productions. They know of the actors, who work hard to create the story on stage. But what about those who bring the sets, lights,...",
+      "byline": "Cadence Acosta, Staff Writer",
+      "category": "Prep Life",
+      "source": "The Seattle Prep Panther",
+      "sourceType": "panther",
+      "sourceIcon": "\ud83d\udcf0",
+      "link": "https://seapreppanther.org/11820/prep-life/the-crew-behind-the-curtains/",
+      "date_iso": "2026-12-14T00:59:44+00:00",
+      "date": "Dec 14, 2026"
+    },
     {
       "headline": "The Secret Lives of Prep Teachers",
       "body": "When students think of their teachers, they likely picture them in the classroom, teaching their respective subjects. But how often do students stop to consider what Prep teachers are like outside of school? Dig a little deeper, and Prep teachers may have more extracurriculars than students. Whether it\u2019s multi-thousand-dollar trading cards, pints of ice cream,...",
@@ -98,30 +122,6 @@
       "link": "https://seapreppanther.org/11798/prep-life/more-than-a-teacher-mr-orejana/",
       "date_iso": "2026-12-11T18:10:41+00:00",
       "date": "Dec 11, 2026"
-    },
-    {
-      "headline": "It is the most wonderful time of the year for gift guides",
-      "body": "With the holidays comes peace, joy, cheer, and stress. Choosing gifts can quickly become something you need to check off your to-do list, rather than a symbol of care and gratitude for the recipient. It is easy to become overwhelmed by the immense amounts of wish lists and guides. What to buy and what to...",
-      "byline": "Charlotte Fleming, Staff Writer",
-      "category": "Entertainment",
-      "source": "The Seattle Prep Panther",
-      "sourceType": "panther",
-      "sourceIcon": "\ud83d\udcf0",
-      "link": "https://seapreppanther.org/11822/entertainment/it-is-the-most-wonderful-time-of-the-year-for-gift-guides/",
-      "date_iso": "2026-12-09T04:01:01+00:00",
-      "date": "Dec 9, 2026"
-    },
-    {
-      "headline": "\u2018Tis the Season to Overconsume",
-      "body": "The holidays are rapidly approaching, and students are buzzing with excitement for the upcoming Christmas break, but what other than Christmas dominates the season of winter? What is people\u2019s top priority this time of year? The answer: holiday shopping. Between Black Friday deals and winter sales, People are buying more now than any other time...",
-      "byline": "The Seattle Prep Panther",
-      "category": "Opinion",
-      "source": "The Seattle Prep Panther",
-      "sourceType": "panther",
-      "sourceIcon": "\ud83d\udcf0",
-      "link": "https://seapreppanther.org/11809/opinion/tis-the-season-to-overconsume/",
-      "date_iso": "2026-12-09T03:59:00+00:00",
-      "date": "Dec 9, 2026"
     }
   ]
 }
