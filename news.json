@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-14T04:03:24.673162",
-  "updated_label": "December 14, 2026 at 4:03 AM",
+  "updated": "2026-12-15T10:26:07.094313",
+  "updated_label": "December 15, 2026 at 10:26 AM",
   "count": 10,
   "stories": [
+    {
+      "headline": "The Holiday Issue",
+      "body": "Click here to view an online version of this issue: December 14, 2026",
+      "byline": "The Seattle Prep Panther",
+      "category": "News",
+      "source": "The Seattle Prep Panther",
+      "sourceType": "panther",
+      "sourceIcon": "\ud83d\udcf0",
+      "link": "https://seapreppanther.org/11913/print-archives/the-holiday-issue-4/",
+      "date_iso": "2026-12-14T22:08:07+00:00",
+      "date": "Dec 14, 2026"
+    },
+    {
+      "headline": "Students and teachers adjust to new phone restrictions",
+      "body": "Today, phones have become one of the most crucial parts of a teenager\u2019s life. With constant pressure to see the newest updates and post on social media, phones play an important role for teenagers, but they are a huge distraction. This required the school to implement a policy for students to unplug during the day...",
+      "byline": "Sasha Worner, Staff Writer",
+      "category": "Prep Life",
+      "source": "The Seattle Prep Panther",
+      "sourceType": "panther",
+      "sourceIcon": "\ud83d\udcf0",
+      "link": "https://seapreppanther.org/11846/prep-life/students-and-teachers-adjust-to-new-phone-restrictions/",
+      "date_iso": "2026-12-14T21:15:35+00:00",
+      "date": "Dec 14, 2026"
+    },
     {
       "headline": "Is Starbucks Worth the Price?",
       "body": "Every time I go to Starbucks, it feels like the price has made an exponential jump since the last time I went. While their festive holiday drinks may look pretty, are they worth the price? I tried three of their seasonal drinks to see if they are really worth the splurge for a seven-dollar Grande. ...",
@@ -97,30 +121,6 @@
       "sourceIcon": "\ud83d\udcf0",
       "link": "https://seapreppanther.org/11810/sports/game-day-outfit-restrictions-the-reasoning/",
       "date_iso": "2026-12-11T18:19:52+00:00",
-      "date": "Dec 11, 2026"
-    },
-    {
-      "headline": "United In School Spirit: Panther Place",
-      "body": "Where would we be without School Spirit? For Seattle Prep, school spirit has grown to be more than something that shows up on the football stands or in assemblies, and instead something that is represented through every smile, every cheer, and most obviously every piece of Prep Merch. Where does all this spirit come...",
-      "byline": "Noel Congdon, Staff Writer",
-      "category": "Prep Life",
-      "source": "The Seattle Prep Panther",
-      "sourceType": "panther",
-      "sourceIcon": "\ud83d\udcf0",
-      "link": "https://seapreppanther.org/11795/prep-life/united-in-school-spirit-panther-place/",
-      "date_iso": "2026-12-11T18:13:24+00:00",
-      "date": "Dec 11, 2026"
-    },
-    {
-      "headline": "More than a Teacher : Mr. Orejana",
-      "body": "The bond between a student and a teacher is rarely easy to forge, but when the teacher is a former student themselves, that dynamic changes completely. Mr. Ian Orejana, a former panther, joined Seattle Prep through its Alumni Service Corps program this year and has already made a tremendous impact on Seattle Prep\u2019s community. \u201cHe\u2019s...",
-      "byline": "Ellie Adams, Staff Writer",
-      "category": "Prep Life",
-      "source": "The Seattle Prep Panther",
-      "sourceType": "panther",
-      "sourceIcon": "\ud83d\udcf0",
-      "link": "https://seapreppanther.org/11798/prep-life/more-than-a-teacher-mr-orejana/",
-      "date_iso": "2026-12-11T18:10:41+00:00",
       "date": "Dec 11, 2026"
     }
   ]
