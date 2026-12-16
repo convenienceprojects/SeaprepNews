@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-15T10:26:07.094313",
-  "updated_label": "December 15, 2026 at 10:26 AM",
+  "updated": "2026-12-16T06:13:30.033325",
+  "updated_label": "December 16, 2026 at 6:13 AM",
   "count": 10,
   "stories": [
+    {
+      "headline": "A little luck never hurt",
+      "body": "Before every Seattle Prep volleyball game, senior captain Maddy Conner \u201827 stands in the locker room and gets her hair right. It has to be slicked back, curled or wavy, pulled into a tight ponytail with \u201cminimal bumps,\u201d and secured with one specific type of hair tie. Rushing is not an option. \u201cMy slick back...",
+      "byline": "Kate Smith, Staff Writer",
+      "category": "Athletics",
+      "source": "The Seattle Prep Panther",
+      "sourceType": "panther",
+      "sourceIcon": "\ud83d\udcf0",
+      "link": "https://seapreppanther.org/11859/sports/a-little-luck-never-hurt/",
+      "date_iso": "2026-12-15T21:26:47+00:00",
+      "date": "Dec 15, 2026"
+    },
+    {
+      "headline": "Beyond the classroom: Students taking their mark on music",
+      "body": "Amid days filled with homework, practices, rehearsals and social life, Prep students create time to pursue their musical passions. Ranging from classic folk to EDM, they find ways to let their artistic side shine. One of these students who lean into their inventive side is Tobi Kunkel \u201928, known for being an aspiring musical artist....",
+      "byline": "Victoria Rodrigo Dermody and Danica Singian",
+      "category": "Prep Life",
+      "source": "The Seattle Prep Panther",
+      "sourceType": "panther",
+      "sourceIcon": "\ud83d\udcf0",
+      "link": "https://seapreppanther.org/11852/prep-life/beyond-the-classroom-students-taking-their-mark-on-music/",
+      "date_iso": "2026-12-15T21:21:03+00:00",
+      "date": "Dec 15, 2026"
+    },
     {
       "headline": "The Holiday Issue",
       "body": "Click here to view an online version of this issue: December 14, 2026",
@@ -97,30 +121,6 @@
       "sourceIcon": "\ud83d\udcf0",
       "link": "https://seapreppanther.org/11824/sports/standout-fall-sports-freshman/",
       "date_iso": "2026-12-11T18:24:06+00:00",
-      "date": "Dec 11, 2026"
-    },
-    {
-      "headline": "New Friends, New Expectations",
-      "body": "As the first semester progresses, the freshmen are beginning to settle into their new environment. Between meeting new people, managing heavier workloads and adjusting to higher expectations, the transition from middle school to high school brings both excitement and challenges. While many freshmen are enjoying the social side of Prep, adjusting to new academic expectations...",
-      "byline": "Harper Hartinger, Staff Writer",
-      "category": "Prep Life",
-      "source": "The Seattle Prep Panther",
-      "sourceType": "panther",
-      "sourceIcon": "\ud83d\udcf0",
-      "link": "https://seapreppanther.org/11814/prep-life/new-friends-new-expectations/",
-      "date_iso": "2026-12-11T18:22:03+00:00",
-      "date": "Dec 11, 2026"
-    },
-    {
-      "headline": "Game-day outfit restrictions; the reasoning",
-      "body": "Tradition is a common theme throughout Seattle Prep. And a favorite tradition amongst students is funny game day outfits. Just this year, though new restrictions have stopped many aspects of these comical outfits even though students appreciate them so much. \u201cIt makes people want to join sports and want to play on a team because...",
-      "byline": "Annelise Lent-Wright, Staff Writer",
-      "category": "Athletics",
-      "source": "The Seattle Prep Panther",
-      "sourceType": "panther",
-      "sourceIcon": "\ud83d\udcf0",
-      "link": "https://seapreppanther.org/11810/sports/game-day-outfit-restrictions-the-reasoning/",
-      "date_iso": "2026-12-11T18:19:52+00:00",
       "date": "Dec 11, 2026"
     }
   ]
